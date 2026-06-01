@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="theme-color" content="#181114" />
+
+<title>Privacy Policy | Mediculator</title>
+<meta name="description" content="Privacy Policy for Mediculator." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet" />
+<script src="https://code.iconify.design/iconify-icon/2.1.0/iconify-icon.min.js"></script>
+
+<style>
+  :root{
+    --bg:#181114; --bg-soft:#1d1518; --surface:#261D20; --brand:#E1539B; --brand-dark:#C3266A;
+    --ink:#F6F7F9; --muted:#BABDBF; --ok:#28A745; --line:rgba(255,255,255,.06);
+    --grad:linear-gradient(135deg,#E1539B 0%,#C3266A 100%);
+    --shadow-glow:0 20px 50px -14px rgba(225,83,155,.5);
+    --r-md:24px; --r-full:999px; --maxw:1160px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  html,body{overflow-x:hidden;max-width:100%}
+  body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--ink);padding-top:68px;
+    -webkit-font-smoothing:antialiased;line-height:1.5}
+  iconify-icon{display:inline-block;vertical-align:-.125em}
+  a{color:inherit;text-decoration:none;transition:color .2s ease}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+  header.nav{position:fixed;top:0;left:0;right:0;z-index:50;backdrop-filter:blur(18px);
+    background:rgba(24,17,20,.72);border-bottom:1px solid var(--line)}
+  .nav-inner{height:68px;display:flex;align-items:center;justify-content:space-between}
+  .logo{display:flex;align-items:center;gap:11px;font-weight:600;font-size:19px;letter-spacing:-.01em}
+  .logo .mark{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;
+    overflow:hidden;box-shadow:var(--shadow-glow)}
+  .logo .mark img{width:100%;height:100%;object-fit:contain}
+  .nav-links{display:flex;align-items:center;gap:4px;font-size:14px;font-weight:500}
+  .nav-links a{padding:9px 14px;border-radius:var(--r-full);color:var(--muted);transition:.2s}
+  .nav-links a:hover{color:var(--ink);background:rgba(255,255,255,.05)}
+  .nav-cta{display:inline-flex;align-items:center;gap:7px;background:var(--grad);color:#fff!important}
+  .pill{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:500;
+    color:var(--brand);background:rgba(225,83,155,.1);border:1px solid rgba(225,83,155,.22);
+    padding:7px 14px;border-radius:var(--r-full)}
+  .privacy{max-width:820px;padding-top:64px;padding-bottom:64px}
+  .back{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:var(--muted);
+    margin-bottom:28px;background:none;border:none;cursor:pointer;font-family:inherit}
+  .back:hover{color:var(--ink)}
+  .privacy h1{font-size:clamp(36px,5vw,54px);font-weight:700;letter-spacing:-.02em;margin-top:18px}
+  .privacy .updated{color:var(--muted);margin-top:12px}
+  .pcard{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);padding:28px;margin-top:18px}
+  .pcard h2{display:flex;align-items:center;gap:12px;font-size:20px;font-weight:600}
+  .pcard h2 iconify-icon{color:var(--brand);font-size:22px}
+  .pcard p{color:var(--muted);margin-top:10px;line-height:1.65}
+  .pcard ul{list-style:none;margin-top:12px;display:flex;flex-direction:column;gap:10px}
+  .pcard li{display:flex;gap:12px;color:var(--muted);line-height:1.5}
+  .pcard li iconify-icon{flex-shrink:0;margin-top:2px;font-size:20px}
+  .pcard li iconify-icon.ok{color:var(--ok)}
+  .pcard li iconify-icon.no{color:var(--brand)}
+  .pcard b{color:var(--ink);font-weight:600}
+  .pcard a{color:var(--brand);font-weight:500}
+  footer{border-top:1px solid var(--line);margin-top:40px;background:var(--bg-soft)}
+  .foot-top{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:48px;padding:54px 24px 32px}
+  .foot-brand .logo{margin-bottom:16px}
+  .foot-brand p{color:var(--muted);max-width:340px}
+  .foot-col{display:flex;flex-direction:column;gap:10px}
+  .foot-col h5{font-size:13px;color:var(--brand);letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+  .foot-col a{color:var(--muted);font-size:14px;display:flex;align-items:center;gap:8px}
+  .foot-col a:hover{color:var(--ink)}
+  .foot-bottom{display:flex;justify-content:space-between;gap:20px;color:var(--muted);font-size:13px;border-top:1px solid var(--line);padding:18px 24px 26px}
+  @media(max-width:760px){
+    .nav-links a:not(.nav-cta){display:none}
+    .foot-top{grid-template-columns:1fr;gap:28px}
+    .foot-bottom{flex-direction:column}
+  }
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a href="index.html" class="logo">
+      <span class="mark"><img src="assets/Logo.png" alt="" /></span>
+      Mediculator
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="index.html#features">Features</a>
+      <a href="index.html#how">How it works</a>
+      <a href="index.html#contact">Contact</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="index.html#contact" class="nav-cta"><iconify-icon icon="ph:google-play-logo-fill" style="font-size:17px"></iconify-icon> Download</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="wrap privacy">
+    <a class="back" href="index.html"><iconify-icon icon="ph:arrow-left"></iconify-icon> Back to home</a>
+    <span class="pill"><iconify-icon icon="ph:lock-key-fill"></iconify-icon> Your privacy</span>
+    <h1>Privacy Policy</h1>
+    <p class="updated">Last updated: January 2026</p>
+
+    <div class="pcard"><h2><iconify-icon icon="ph:buildings-fill"></iconify-icon> Who operates this app</h2>
+      <p>Mediculator is developed and operated by <b>Veslor</b>. This policy explains what information the app handles and how it is protected.</p></div>
+
+    <div class="pcard"><h2><iconify-icon icon="ph:envelope-simple-fill"></iconify-icon> Information we collect</h2>
+      <p>We keep data collection to an absolute minimum:</p>
+      <ul>
+        <li><iconify-icon icon="ph:check-circle-fill" class="ok"></iconify-icon> The only personal information we collect is your <b>email address</b>.</li>
+        <li><iconify-icon icon="ph:check-circle-fill" class="ok"></iconify-icon> Calculator inputs are processed to generate results and are not used to identify you.</li>
+      </ul></div>
+
+    <div class="pcard"><h2><iconify-icon icon="ph:eye-slash-fill"></iconify-icon> No third-party tracking or ads</h2>
+      <ul>
+        <li><iconify-icon icon="ph:x-circle-fill" class="no"></iconify-icon> We do <b>not</b> use third-party tracking technologies.</li>
+        <li><iconify-icon icon="ph:x-circle-fill" class="no"></iconify-icon> We do <b>not</b> display advertisements.</li>
+        <li><iconify-icon icon="ph:x-circle-fill" class="no"></iconify-icon> We do <b>not</b> engage in remarketing or sell your data.</li>
+      </ul></div>
+
+    <div class="pcard"><h2><iconify-icon icon="ph:user-minus-fill"></iconify-icon> Children's privacy</h2>
+      <p>Mediculator is <b>not intended for children under 13</b>. We do not knowingly collect information from anyone under that age. If you believe a child has provided us with personal information, please contact us so we can remove it.</p></div>
+
+    <div class="pcard"><h2><iconify-icon icon="ph:chat-circle-dots-fill"></iconify-icon> Contact</h2>
+      <p>Questions about this policy? Reach us at <a href="mailto:ali.pixelator@gmail.com">ali.pixelator@gmail.com</a>.</p></div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot-top">
+    <div class="foot-brand">
+      <a href="index.html" class="logo">
+        <span class="mark"><img src="assets/Logo.png" alt="" /></span> Mediculator
+      </a>
+      <p>Every essential medical and health calculator in one beautifully simple app. Built by Veslor.</p>
+    </div>
+    <div class="foot-col">
+      <h5>Product</h5>
+      <a href="index.html#features">Features</a>
+      <a href="index.html#how">How it works</a>
+      <a href="index.html#contact">Get Started</a>
+    </div>
+    <div class="foot-col">
+      <h5>Company</h5>
+      <a href="privacy.html"><iconify-icon icon="ph:lock-simple"></iconify-icon> Privacy Policy</a>
+      <a href="mailto:ali.pixelator@gmail.com"><iconify-icon icon="ph:envelope-simple"></iconify-icon> ali.pixelator@gmail.com</a>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <span>&copy; 2026 Veslor. All rights reserved.</span>
+    <span>Not a substitute for professional medical judgment.</span>
+  </div>
+</footer>
+
+</body>
+</html>
